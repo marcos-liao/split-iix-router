@@ -1,0 +1,30 @@
+# Generated APNIC prefix data
+indonesia-prefixes.txt
+*.tmp
+*.tmp.*
+
+# Runtime and local logs
+*.log
+*.pid
+*.bak
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local agent/tooling metadata
+.agents/
+.codex/
+
+# Test/cache folders
+__pycache__/
+.pytest_cache/
+.coverage

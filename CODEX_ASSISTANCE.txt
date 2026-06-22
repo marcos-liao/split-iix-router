@@ -1,0 +1,9 @@
+Keterangan:
+
+Project ini dibuat dan dibantu dengan Codex.
+
+Tujuan project ini adalah mencoba workflow pure berbasis Codex,
+tanpa campur tangan Claude Code.
+
+Folder induk mungkin biasa dipakai untuk project yang dibuat atau dibantu
+oleh Claude Code, tetapi project ini diniatkan sebagai project Codex-only.
